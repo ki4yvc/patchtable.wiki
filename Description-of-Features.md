@@ -1,5 +1,4 @@
-# Description of Features
-## Collection Management
+# Collection Management
 A user will add memorabilia to the system. The user can either add memorabilia for his personal inventory management, to share for the greater good of data collection, or to trade. When the user is putting an article of memorabilia in his inventory, he can indicate if he would like it to be available to trade, whether he wants to sell it, 
 ### Data Collected about Memorabilia
 * Type (Patch, Uniform, Accessory etc.)
